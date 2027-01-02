@@ -1,0 +1,11 @@
+ads-api.tiktok.com
+ads-pixiv.net
+ads-sg.tiktok.com
+ads.tiktok.com
+ads.youtube.com
+insights-collector.gog.com
+log-upload-os.hoyoverse.com
+full:adeventtracker.spotify.com
+full:adstudio-assets.scdn.co
+full:bloodhound.spotify.com
+full:disney.my.sentry.io
